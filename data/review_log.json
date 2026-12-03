@@ -713,6 +713,12 @@
       "item_key": "PXVDD9QC",
       "title": "Drone-Based Quantum Key Distribution",
       "url": "https://doi.org/10.1364/CLEO_AT.2020.JW2A.16"
+    },
+    {
+      "date": "2026-12-03",
+      "item_key": "DF2FIM3Z",
+      "title": "Decoy State Quantum Key Distribution",
+      "url": "https://link.aps.org/doi/10.1103/PhysRevLett.94.230504"
     }
   ]
 }
