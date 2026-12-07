@@ -737,6 +737,12 @@
       "item_key": "Y3NKP77S",
       "title": "Microsatellite-based real-time quantum key distribution",
       "url": "https://www.nature.com/articles/s41586-025-08739-z"
+    },
+    {
+      "date": "2026-12-07",
+      "item_key": "ZPRYR6GR",
+      "title": "Phase Noise in Real-World Twin-Field Quantum Key Distribution",
+      "url": "http://arxiv.org/abs/2310.08621"
     }
   ]
 }
